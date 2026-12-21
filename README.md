@@ -21,7 +21,7 @@
 
 ## Install
 
-Requires DeepSeek Harness `0.2.2-rc.5` or a compatible newer `0.2.x` version. The compatibility range also includes `0.3.0-rc.2` (the core in DSH NEXT `2.0.28-next`) and `0.3.0-rc.4` (the core in DSH Desktop `0.3.0-rc.4`). Other `0.3.x` versions are outside the declared range.
+The plugin does not declare a DeepSeek Harness version requirement, so any version can install it. It has been tested with `0.2.2-rc.5`, `0.3.0-rc.2` (the core in DSH NEXT `2.0.28-next`), and `0.3.0-rc.4` (the core in DSH Desktop `0.3.0-rc.4`).
 
 In DSH NEXT, open **Plugins → Plugin Market** and search for `dsh-quote-reply`. Choose the entry by **`hiyced`** under **Sessions & Messages**.
 
